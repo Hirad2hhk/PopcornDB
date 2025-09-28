@@ -1,0 +1,4 @@
+.env
+/zips
+*.tsv
+.DS_Store
